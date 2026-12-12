@@ -1,0 +1,22 @@
+Idea:
+A simple digital clock PCBA with LEDs to display the time in either military or standard time
+
+Power:
+- A USB C port to provide 5 V power
+
+Interfaces:
+- USB C interface for programming the MCU and then for powering it
+- A switch for selecting on off daylight savings
+- A switch for selecting military or standard time
+- A potentiometer for adjusting the brightness of the display
+
+Output:
+- 4 digit places to tell the time
+- Each digit consists of 7 red LEDs
+- Two LEDs for the colon between the first two digits and the last two
+- An LED to depict AM (off) or PM (on)
+
+Physical:
+- 1.5" H x 4" W
+- All components SMD on front, only USB C port on back
+- Leave 0.25" on each side for 3D printed angle bracket mounts
