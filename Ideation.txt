@@ -20,3 +20,6 @@ Physical:
 - 1.5" H x 4" W
 - All components SMD on front, only USB C port on back
 - Leave 0.25" on each side for 3D printed angle bracket mounts
+
+Sourcing:
+- Use JLCPCB's PCBA service, only use components from JLCPCB's parts library
