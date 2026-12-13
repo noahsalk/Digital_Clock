@@ -12,7 +12,7 @@ Interfaces:
 
 Output:
 - 4 digit places to tell the time
-- Each digit consists of 7 red LEDs
+- Each digit consists of a 7 segment display with red LEDs
 - Two LEDs for the colon between the first two digits and the last two
 - An LED to depict AM (off) or PM (on)
 
